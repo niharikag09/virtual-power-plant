@@ -1,8 +1,8 @@
 import React from 'react';
-import TabbedApp from './TabbedApp';
+import EnhancedDashboard from './components/Dashboard/EnhancedDashboard';
 
 const App: React.FC = () => {
-  return <TabbedApp />;
+  return <EnhancedDashboard />;
 };
 
 export default App;
